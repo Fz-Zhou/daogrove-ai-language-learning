@@ -7,7 +7,7 @@ The interface adds Chinese, pinyin, English meaning, survival vocabulary, and ph
 > [!IMPORTANT]
 > This is a public, documentation-only portfolio case study. The production application and source code remain private. This repository contains no credentials, customer data, production URLs, real business metrics, private prompts, webhook definitions, or deployment configuration.
 
-![Scripted Daogrove conversation demo](screenshots/conversation.png)
+![Daogrove landing page with an ink-wash bamboo interface](screenshots/landing.png)
 
 ## The problem
 
@@ -34,25 +34,21 @@ The practice loop is intentionally narrow:
 
 The product includes authored entry scenarios for predictable quality, pre-generated common scenarios for fast startup, and schema-validated generation for long-tail requests.
 
-## Demo screens
+## Product screens
 
-The media in this repository consists of portfolio-safe renders based on implemented UI states, using authored, scripted, or synthetic content. No real learner conversation, account, message, payment record, or production analytic appears in these images.
+These are direct captures of the implemented Daogrove interface using the public, authored hotel pressure-test flow. They contain no learner account, private conversation, payment record, production URL, or production analytic.
+
+### Scenario setup
+
+![Daogrove hotel check-in scenario setup](screenshots/scenario-entry.png)
+
+The setup page makes the role-play contract explicit before the microphone starts: the situation, AI role, learner goal, and opening phrase are visible in one place.
 
 ### Live conversation support
 
-The conversation render above shows the spoken AI staying in character while the interface supplies progressive support. A controlled plot twist trains recovery, not only memorization.
+![Daogrove live hotel conversation interface](screenshots/conversation.png)
 
-### Post-practice review
-
-![Post-practice review](screenshots/practice.png)
-
-The review summarizes task coverage, phrases, vocabulary, and the complication encountered. It is a practice snapshot—not an artificial fluency score.
-
-### Product-learning dashboard
-
-![Synthetic product-learning dashboard](screenshots/dashboard.png)
-
-This recruiter-facing dashboard is populated entirely with illustrative counts and is visibly labeled as demo data. It shows the product questions the event model is designed to answer without disclosing real metrics.
+The live page keeps the spoken exchange primary while supplying the current transcript, a phrase to use, task guidance, microphone state, and survival vocabulary. The screenshot shows the implemented interface—not a separately designed portfolio mockup.
 
 ## System overview
 
@@ -141,9 +137,9 @@ daogrove-ai-language-learning/
 ├── diagrams/
 │   └── system-architecture.png
 ├── screenshots/
-│   ├── conversation.png
-│   ├── practice.png
-│   └── dashboard.png
+│   ├── landing.png
+│   ├── scenario-entry.png
+│   └── conversation.png
 └── examples/
     └── learning-workflow.md
 ```
@@ -170,4 +166,4 @@ Intentionally excluded:
 - real dashboards, traffic, conversion, revenue, or reliability figures;
 - internal system prompts, agent prompts, tool payloads, and private workflow definitions.
 
-All names, transcripts, counts, timestamps, and dashboard values shown here are scripted or synthetic.
+The screenshots are direct captures of the implemented public interface using an authored demo scenario. Any example transcripts or illustrative values elsewhere in this case study are fictional or synthetic.

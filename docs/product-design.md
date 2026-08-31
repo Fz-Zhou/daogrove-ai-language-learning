@@ -10,7 +10,7 @@ Its core job is:
 
 The private product supports scenario selection, custom scenario generation, realtime voice role-play, bilingual transcript support, phrase coaching, and post-practice review.
 
-This public document is a sanitized product case study. Every screenshot, transcript, name, and metric is scripted or synthetic.
+This public document is a sanitized product case study. Its screenshots are direct captures of the implemented public interface using an authored demo scenario; any example transcripts, names, or metrics elsewhere are scripted or synthetic.
 
 ## Problem framing
 
