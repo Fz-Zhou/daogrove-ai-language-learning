@@ -4,8 +4,10 @@ Daogrove is a voice-first Mandarin practice product for travelers preparing for 
 
 The interface adds Chinese, pinyin, English meaning, survival vocabulary, and phrase coaching without turning the role-play into a translation lesson.
 
+**Live product:** [Open Daogrove →](https://daogrove.com)
+
 > [!IMPORTANT]
-> This is a public, documentation-only portfolio case study. The production application and source code remain private. This repository contains no credentials, customer data, production URLs, real business metrics, private prompts, webhook definitions, or deployment configuration.
+> This is a public, documentation-only portfolio case study. The production application and source code remain private. This repository contains no credentials, customer data, real business metrics, private prompts, webhook definitions, or deployment configuration.
 
 ![Daogrove landing page with an ink-wash bamboo interface](screenshots/landing.png)
 
@@ -161,7 +163,7 @@ Intentionally excluded:
 
 - application source, Git history, build artifacts, and deployment files;
 - API keys, signing secrets, access tokens, and environment values;
-- production domains, account identifiers, infrastructure IDs, and webhook details;
+- private account identifiers, infrastructure IDs, webhook details, and non-public service endpoints;
 - learner, customer, message, billing, feedback, or operational records;
 - real dashboards, traffic, conversion, revenue, or reliability figures;
 - internal system prompts, agent prompts, tool payloads, and private workflow definitions.
